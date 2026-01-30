@@ -1,6 +1,6 @@
 from django.urls import path
-from . import views
+from .views import AllModels
 
 urlpatterns = [
-    # Paths will go here once views are created
+    path('', AllModels.as_view(), name='all_models'),
 ]
