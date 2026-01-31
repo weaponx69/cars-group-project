@@ -21,6 +21,5 @@ from django.views.generic import TemplateView
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/v1/car/', include("car_app.urls")),
-    path('api/v1/model/', include("model_app.urls")),
     path('', TemplateView.as_view(template_name='index.html')),
 ]
